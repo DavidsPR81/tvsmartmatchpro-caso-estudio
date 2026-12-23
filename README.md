@@ -4,7 +4,7 @@ Caso práctico sobre la web oficial de **TVSmartMatchPRO**, [tvsmartmatch.com](h
 
 > **El código fuente es privado.** Este repositorio solo reúne la documentación del proyecto y capturas. Las cifras que aparecen se pueden contrastar con el código y los informes del repositorio privado; donde un dato tiene limitaciones, se indican.
 
-![Portada de tvsmartmatch.com en escritorio: titular «Acierta con tu próximo televisor», televisor retro con interfaz IA y llamada a probar la app](assets/portada.png)
+![Portada en escritorio con cabecera de cristal (Inicio, Cómo funciona, Sobre TVSmartMatchPRO, Guías, FAQ, Soporte), titular «Acierta con tu próximo televisor.» e icono oficial de la app (televisor retro con pantalla IA) y resplandor azul](assets/portada.png)
 
 ---
 
@@ -246,15 +246,15 @@ Alineado con la app: sistema de cristal «Cristal PRO» con reflejos en azul y c
 | [`assets/guia.png`](assets/guia.png) | Guía «Qué tamaño de televisor elegir según la distancia al sofá» |
 | [`assets/formulario-testers.png`](assets/formulario-testers.png) | Formulario de solicitud para las versiones de prueba |
 
-![Portada en móvil: hero con televisor IA, titular y botones «Quiero probar la app» y «Ver cómo funciona»](assets/portada-movil.png)
+![Portada en móvil con icono de la app, etiqueta «Próximamente en Google Play y App Store», titular y botones «Quiero probar la app» / «Ver cómo funciona»](assets/portada-movil.png)
 
-![Banner de cookies «Tu privacidad» con opciones Aceptar todas, Rechazar opcionales y Configurar](assets/banner-cookies.png)
+![Banner «Tu privacidad» con Aceptar todas, Rechazar opcionales y Configurar](assets/banner-cookies.png)
 
-![Diálogo Preferencias de cookies con cookies necesarias activas y analítica desactivada por defecto](assets/preferencias-cookies.png)
+![Diálogo «Preferencias de cookies»: Necesarias siempre activas; Analítica · Google Analytics desactivada por defecto](assets/preferencias-cookies.png)
 
-![Guía de compra sobre tamaño de televisor según la distancia al sofá](assets/guia.png)
+![Guía «Qué tamaño de televisor elegir según la distancia al sofá» con fecha de publicación/actualización, autor e índice «En esta página»](assets/guia.png)
 
-![Formulario «Prueba la app antes que nadie» con email, plataforma y consentimiento de privacidad](assets/formulario-testers.png)
+![Formulario «Prueba la app antes que nadie» en dos columnas con Email, Plataforma, Nombre (opcional), consentimiento de privacidad y «Enviar solicitud»](assets/formulario-testers.png)
 
 ---
 
