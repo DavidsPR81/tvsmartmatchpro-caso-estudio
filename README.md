@@ -79,7 +79,7 @@ Fechas reales tomadas del historial de Git y del estado publicado (hora peninsul
 | 2 oct 2026 (tarde) | Doble opt-in de Brevo para testers y plantillas nuevas para los emails de contacto. Publicación de la web nueva en producción (PR #1). |
 | 2 oct 2026 (noche) | Paquete SEO-1 (PR #2): datos estructurados, redirección del sitemap antiguo, ajuste de la política de seguridad para Analytics, favicons definitivos y consentimiento denegado por defecto. |
 | 3 oct 2026 | Página de confirmación de cuenta para la app (PR #3). |
-| 23–24 dic 2026 | Rediseño visual alineado con la app (sistema «Cristal PRO»), mejoras de SEO, nuevas guías de compra y página `/sobre`. |
+| 23–24 dic 2026 | Rediseño visual alineado con la app (sistema «Cristal PRO»), mejoras de SEO, nuevas guías de compra y página `/sobre`. El 24 dic, refinamientos del hero, del pie y de las tablas en móvil. |
 
 Los tres bloques de octubre llegaron a producción mediante pull request, revisados antes en una vista previa de despliegue.
 
@@ -102,6 +102,7 @@ Los tres bloques de octubre llegaron a producción mediante pull request, revisa
 - Sitemap generado automáticamente; las páginas de confirmación llevan `noindex` y quedan fuera de él.
 - Redirecciones 301 desde las URLs de la web anterior (alias legales en español, `/beta`, `/sitemap.xml`) para no perder enlaces.
 - Sitemap publicado en `sitemap-index.xml` / `sitemap-0.xml` y dado de alta en Google Search Console.
+- Con el contenido al día (18 URLs indexables), el seguimiento en Search Console consiste en verificar que el sitemap se lea sin errores, revisar la cobertura de las URLs nuevas (`/sobre` y las guías de diciembre) y solicitar indexación solo si alguna tarda en aparecer.
 
 ### Accesibilidad
 
@@ -165,7 +166,7 @@ Los tres bloques de octubre llegaron a producción mediante pull request, revisa
 
 ## Estado actual de la web
 
-Comprobado el **24 de diciembre de 2026** en [tvsmartmatch.com](https://tvsmartmatch.com).
+Comprobado el **24 de diciembre de 2026** en [tvsmartmatch.com](https://tvsmartmatch.com), incluido el estado tras los refinamientos del mismo día.
 
 ### Alcance publicado
 
@@ -204,6 +205,7 @@ Títulos tal como aparecen en [tvsmartmatch.com/guias](https://tvsmartmatch.com/
 ### Contenido destacado de la portada
 
 - Titular: «Acierta con tu próximo televisor.»
+- Etiqueta «Próximamente en Google Play y App Store» (sin repetir «Para iPhone y Android» en el hero).
 - Bloques de producto: recomendación personalizada, comparador, catálogo con fichas y enlace a tienda.
 - Panel de notas por uso (gaming, cine, deportes, salón luminoso, calidad‑precio) y vitrina de las ocho marcas.
 - Mensaje del fundador «Por qué creé TVSmartMatchPRO» (David Pérez; más de 17 años vendiendo y asesorando sobre televisores).
@@ -211,7 +213,9 @@ Títulos tal como aparecen en [tvsmartmatch.com/guias](https://tvsmartmatch.com/
 
 ### Rediseño visual (23–24 dic 2026)
 
-Alineado con la app: sistema de cristal «Cristal PRO» con reflejos en azul y cian, cabecera de cristal con enlace «Inicio», hero con anillos luminosos, panel de anillos de puntuación, vitrina de marcas, guía destacada y rejilla 3×2 de guías, cabeceras de cristal en páginas interiores, acordeones unificados y pie de página reorganizado en cuatro columnas.
+Alineado con la app: sistema de cristal «Cristal PRO» con reflejos en azul y cian, cabecera de cristal con enlace «Inicio», panel de anillos de puntuación, vitrina de marcas, guía destacada y rejilla 3×2 de guías, cabeceras de cristal en páginas interiores, acordeones unificados y pie de página en cuatro columnas en escritorio.
+
+**Refinamientos del 24 de diciembre de 2026:** el hero muestra solo el icono oficial de la app con un resplandor azul suave (sin caja de cristal ni anillos luminosos detrás) y un tamaño algo menor en escritorio; se eliminó la línea repetida «Para iPhone y Android» del hero, manteniendo la etiqueta «Próximamente en Google Play y App Store»; el pie se reorganiza en anchos medios para que los enlaces largos no se partan; y las tablas de las guías son más compactas en el móvil.
 
 ---
 
