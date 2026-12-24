@@ -103,6 +103,7 @@ Los tres bloques de octubre llegaron a producción mediante pull request, revisa
 - Redirecciones 301 desde las URLs de la web anterior (alias legales en español, `/beta`, `/sitemap.xml`) para no perder enlaces.
 - Sitemap publicado en `sitemap-index.xml` / `sitemap-0.xml` y dado de alta en Google Search Console.
 - Con el contenido al día (18 URLs indexables), el seguimiento en Search Console consiste en verificar que el sitemap se lea sin errores, revisar la cobertura de las URLs nuevas (`/sobre` y las guías de diciembre) y solicitar indexación solo si alguna tarda en aparecer.
+- El 24 de diciembre de 2026, una auditoría SEO en móvil midió **100 en SEO** y **99 en Rendimiento** con Lighthouse. Las guías usan un título SEO propio (60 caracteres o menos) para Google, sin alterar el encabezado visible; el sitemap dejó de declarar fechas de modificación artificiales; y la imagen del hero en móvil se aligeró de 27,6 a 11,7 KB.
 
 ### Accesibilidad
 
