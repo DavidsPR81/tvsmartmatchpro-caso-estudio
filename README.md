@@ -215,7 +215,9 @@ Títulos tal como aparecen en [tvsmartmatch.com/guias](https://tvsmartmatch.com/
 
 Lo alineé con la app: sistema de cristal «Cristal PRO» con reflejos en azul y cian, cabecera de cristal con enlace «Inicio», panel de anillos de puntuación, vitrina de marcas, guía destacada y rejilla 3×2 de guías, cabeceras de cristal en páginas interiores, acordeones unificados y pie de página en cuatro columnas en escritorio.
 
-El 24 de diciembre hice unos últimos ajustes: el hero muestra solo el icono oficial de la app con un resplandor azul suave (sin caja de cristal ni anillos luminosos detrás) y un tamaño algo menor en escritorio; quité la línea repetida «Para iPhone y Android» del hero y mantuve la etiqueta «Próximamente en Google Play y App Store»; reorganicé el pie en anchos medios para que los enlaces largos no se partan; y dejé más compactas las tablas de las guías en el móvil.
+El 24 de diciembre hice unos últimos ajustes: el hero muestra solo el icono oficial de la app con un resplandor azul suave (sin caja de cristal ni anillos luminosos detrás) y un tamaño algo menor en escritorio; quité la línea repetida «Para iPhone y Android» del hero y mantuve la etiqueta «Próximamente en Google Play y App Store»; y reorganicé el pie en anchos medios para que los enlaces largos no se partan.
+
+El 25 de diciembre pulí el aspecto: saqué los enlaces del menú superior de la cápsula (con el mismo hover y el marcado activo), suavicé el resplandor detrás del icono del hero, hice que la tarjeta «Respaldo profesional» encajara con las demás, unifiqué las tarjetas de las guías con el «Leer guía» debajo del texto a la derecha, igualé el ancho de varios bloques (mensaje del fundador, FAQ, pasos para eliminar la cuenta, Sobre y Cómo funciona) y, en móvil, las tablas de las guías muestran cada fila como un bloque legible. Buscaba coherencia, un aspecto más limpio y que se lea mejor en el teléfono.
 
 ---
 
